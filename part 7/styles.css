@@ -1,0 +1,165 @@
+body {
+  margin: 0;
+  font-family: 'Abel', sans-serif;
+  background-color: #E0E0E6;
+  color: #000;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main-header {
+  background: linear-gradient(90deg, #6C7173, #3E3F40);
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 40px;
+  font-family: 'Abhaya Libre', serif;
+}
+
+.logo {
+  font-size: 1.3rem;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-family: 'Abel', sans-serif;
+  font-size: 0.95rem;
+  text-transform: lowercase;
+  padding: 5px 14px;
+  transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  background: linear-gradient(90deg, #A4A6A6, #6C7173);
+  border-radius: 7px;
+}
+
+.form-section {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.form-section h1 {
+  font-family: 'Abhaya Libre', serif;
+  font-weight: 800;
+  margin-bottom: 25px;
+}
+
+.tab-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.tab-btn {
+  background: linear-gradient(90deg, #6C7173, #3E3F40);
+  color: #fff;
+  border: none;
+  padding: 10px 30px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.tab-btn.active {
+  background: linear-gradient(90deg, #A4A6A6, #6C7173);
+}
+
+.form-box {
+  display: none;
+  flex-direction: column;
+  background-color: #f8f8ff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  padding: 30px 40px;
+  width: 100%;
+  max-width: 420px;
+  text-align: left;
+}
+
+.form-box.active {
+  display: flex;
+}
+
+label {
+  margin-bottom: 6px;
+  font-size: 0.95rem;
+}
+
+input {
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-family: 'Abel', sans-serif;
+  font-size: 0.95rem;
+}
+
+.btn {
+  display: inline-block;
+  background: linear-gradient(90deg, #6C7173, #3E3F40);
+  color: #fff;
+  text-decoration: none;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #7c8183;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.25);
+}
+
+#passwordStrength {
+  height: 8px;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+.form-message {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: red;
+}
+
+footer {
+  background-color: #3F4041;
+  color: #fff;
+  text-align: center;
+  padding: 6px 0;
+  font-size: 0.85rem;
+  margin-top: auto;
+}
+
+@media (max-width: 768px) {
+  .main-header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .form-box {
+    padding: 25px;
+    width: 90%;
+  }
+}

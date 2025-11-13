@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Orders - Viktoriya</title>
+  <link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@800&family=Abel&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+  <header class="main-header">
+    <div class="logo">Viktoriya</div>
+    <ul class="nav-links">
+      <li><a href="../part 1/index.html">home</a></li>
+      <li><a href="../part 2/index.html">shop</a></li>
+      <li><a href="#">basket</a></li>
+      <li><a href="#">board</a></li>
+      <li><a href="#" class="active">information</a></li>
+    </ul>
+  </header>
+
+  <main class="info-page">
+    <div class="info-container">
+      <h1>Your Orders</h1>
+
+       <input
+       type="text"
+       id="searchInput"
+       placeholder="Search orders..."
+       style="padding: 10px; width: 100%; margin-bottom: 20px; border-radius: 6px; border: 1px solid #ccc;"
+       />
+
+      <div id="ordersList" class="orders-list">
+      </div>
+
+      <button id="clearAll" class="order-btn">Remove all orders</button>
+    </div>
+  </main>
+
+  <footer>
+    © 2025 Victoria. All rights reserved.
+  </footer>
+
+</body>
+</html>
